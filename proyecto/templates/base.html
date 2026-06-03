@@ -1,0 +1,68 @@
+{% load static %}
+<body>
+
+<div class="contenedor">
+
+    <div class="panel-entrada">
+        <h1>Analizador de Números</h1>
+        <link rel= "stylesheet" href= "{% static 'style.css' %}" >
+
+
+        <form method="POST">
+            {% csrf_token %}
+            <input type="text" name="analizar" placeholder="1,2,3,4">
+            <button type="submit">Analizar</button>
+            <div class = "aviso">
+            <strong>{{ error }}</strong>
+        </div>
+        </form>
+    </div>
+
+    <div class="panel-resultados">
+        <h2>Resultados</h2>
+
+        <div class="item">
+            <span>Suma</span>
+            <strong>{{ suma }}</strong>
+        </div>
+
+        <div class="item">
+            <span>Promedio</span>
+            <strong>{{ promedio }}</strong>
+        </div>
+
+        <div class="item">
+            <span>Mayor</span>
+            <strong>{{ mayor }}</strong>
+        </div>
+
+        <div class="item">
+            <span>Menor</span>
+            <strong>{{ menor }}</strong>
+        </div>
+
+        <div class="item">
+            <span>Pares</span>
+            <strong>{{ pares }}</strong>
+        </div>
+
+        <div class="item">
+            <span>Impares</span>
+            <strong>{{ impares }}</strong>
+        </div>
+
+        <div class="item">
+            <span>Cuadrados</span>
+            <strong>{{ cuadrados }}</strong>
+        </div>
+
+        <div class="item">
+            <span>Ordenados</span>
+            <strong>{{ ordenados }}</strong>
+        </div>
+        
+    </div>
+
+</div>
+
+</body
